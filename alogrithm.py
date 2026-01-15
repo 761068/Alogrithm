@@ -9,7 +9,6 @@ Original file is located at
 
 import heapq
 
-# Graph with 14 nodes
 graph = {
     'A': [('B',1), ('C',2)],
     'B': [('A',1), ('D',3), ('E',1)],
@@ -27,7 +26,7 @@ graph = {
     'N': [('K',1)]
 }
 
-# Heuristic values
+
 h = {
     'A':10,'B':8,'C':9,'D':7,'E':6,
     'F':5,'G':7,'H':4,'I':3,'J':4,
